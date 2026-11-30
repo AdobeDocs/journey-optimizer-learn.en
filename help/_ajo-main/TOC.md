@@ -10,7 +10,6 @@ auto-video-transcripts: true
 + [Journey Optimizer Tutorials](/help/_ajo-main/overview.md)
 + Introduction to Journey Optimizer {#introduction-to-journey-optimizer}
   + [Journey Optimizer - Overview](/help/introduction/journey-optimizer-overview.md)
-  + {hide-from-toc} [Introduction to Journey Optimizer](/help/introduction/introduction.md)
   + [Key capabilities](/help/introduction/key-capabilities.md)
   + [Roles and the user interface](/help/introduction/roles-and-the-user-interface-feature-video.md)
   + {hide-from-toc} [Architecture](/help/introduction/architecture.md)
