@@ -1,12 +1,11 @@
 ---
 title: Exercise 3 - Create a ranking method and selection strategy
-description: Create a personalized AI optimization model and a rule-based ranking formula, then assemble your offer collection, eligibility rules, and ranking method into a reusable selection strategy.
-feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration: 
-last-substantial-update: 2026-11-20
+description: Create an AI optimization model and ranking formula, then combine offers, eligibility rules, and ranking into a reusable selection strategy.
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 459
+last-substantial-update: 2026-12-04
 jira: KT-23210
 index: false
 recommendations: noCatalog, noDisplay

@@ -1,11 +1,11 @@
 ---
 title: Experience the customer journey
-description: Explore the end-to-end customer experience on the SecurFinancial demo site — from anonymous visitor to registered user with a personalized product offer, through a loan application that triggers a real-time SMS — all orchestrated by Adobe Journey Optimizer.
+description: Explore the SecurFinancial customer journey, from anonymous visitor to personalized product offers and an SMS triggered by a loan application.
 feature: Journeys, Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Technical Video
-duration: 198
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
+duration: 199
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21187
 recommendations: noCatalog, noDisplay

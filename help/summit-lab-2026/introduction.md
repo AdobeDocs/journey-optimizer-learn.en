@@ -1,11 +1,11 @@
 ---
-title: AI-Powered Decisioning for Web Experiences in Adobe Journey Optimizer - Introduction
-description: Learn how to construct a decisioning system using Adobe Journey Optimizer. Configure logic that identifies the most suitable product offer per customer, considering financial profile and real-time actions, then deploy consistently via web banner and SMS.
+title: Adobe Journey Optimizer web decisioning - Introduction
+description: Learn how to build a decisioning workflow in Adobe Journey Optimizer to select personalized product offers and deliver them through web banners and SMS.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Tutorial
-duration: 168
+duration: 169
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21181
 autotag-review: '2026-05-12T17:43:19.265Z'
@@ -44,4 +44,8 @@ Over the course of five exercises, you learn how to construct a decisioning syst
 
 >[!VIDEO](https://video.tv.adobe.com/v/3489058/?learn=on&enablevpops)
 
-View the workbook [here](https://adobelabs.dev/developers/l610/).
+View the Summit lab workbook [here](https://adobelabs.dev/events/summit26/developers/l610/).
+
+>[!NOTE]
+>
+>The lab environment used in this tutorial was available only during the live Summit session. Use the Summit Lab workbook as a reference to understand the workflow. You may not be able to reproduce every step in your own environment.
