@@ -1,11 +1,11 @@
 ---
 title: Under the Hood - Offers, Collections, and Decisions Rules
-description: Explore how offers, collections, and eligibility rules are configured in Adobe Journey Optimizer Decisioning to control which customers qualify for which product offer.
+description: Explore how offers, collections, and eligibility rules in Adobe Journey Optimizer Decisioning determine which customers qualify for product offers.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration: 567
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 568
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21209
 index: false

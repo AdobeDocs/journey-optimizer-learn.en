@@ -2,9 +2,9 @@
 title: Lecture 2 - Understand ranking methods
 description: Learn about the different ranking methods available in Adobe Journey Optimizer Decisioning, including AI optimization models and rule-based ranking formulas.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
+role: Developer, User
+level: Beginner
+doc-type: Feature Video
 duration: 153
 last-substantial-update: '2026-05-22T00:00:00.000Z'
 jira: KT-21384

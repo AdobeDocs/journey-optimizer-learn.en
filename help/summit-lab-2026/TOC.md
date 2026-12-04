@@ -1,8 +1,9 @@
 ---
 user-guide-title: AI-Powered Decisioning for Web Experiences in Adobe Journey Optimizer
 user-guide-description: In this lab, you learn how to construct a decisioning system using Adobe Journey Optimizer. You configure logic that identifies the most suitable product offer per customer, considering financial profile and real-time actions, then deploy consistently via web banner and SMS.
-role: User
-level: Beginner,Intermediate
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
 breadcrumb-title: ai-powered-decisioning-for-web-experiences
 breadcrumb-url: /docs/journey-optimizer-learn/summit-labs/ai-powered-decisioning-for-web-experiences/introduction
 auto-video-transcripts: true
@@ -26,7 +27,6 @@ level_v2:
 # AI-Powered Decisioning for Web Experiences {#ai-powered-decisioning-for-web-experiences}
 
 + [Introduction](/help/summit-lab-2026/introduction.md)
-+ [Set up the lab environment](/help/summit-lab-2026/set-up-the-lab-environment.md)
 + [Exercise 1 - Experience the customer journey](/help/summit-lab-2026/exercise-1-experience-the-customer-journey.md)
 + [Lecture 1 - How Experience Decisioning works](/help/summit-lab-2026/lecture-1-how-experience-decisioning-works.md)
 + [Exercise 2 - Under the hood - offers, collections, and decisions rules](/help/summit-lab-2026/exercise-2-under-the-hood.md)

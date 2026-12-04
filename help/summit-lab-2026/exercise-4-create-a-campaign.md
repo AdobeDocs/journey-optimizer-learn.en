@@ -1,12 +1,11 @@
 ---
-title: Exercise 4 - Create a campaign to deliver a web decision
-description: Link a selection strategy to a Code-Based Experience for real-time web banner personalization.
-feature: Campaigns, Code-based Experiences
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration: 
-last-substantial-update: 2026-11-18
+title: Exercise 4 - Deliver a web decision with a campaign
+description: In this exercise, you link a selection strategy to a Code-Based Experience for real-time web banner personalization.
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 578
+last-substantial-update: 2026-12-04
 jira: KT-23180
 index: false
 autotag-review: '2026-05-14T18:11:56.742Z'
@@ -36,7 +35,7 @@ topic_v2:
     internal-label: Personalization
 ---
 
-# Exercise 4 - Create a campaign to deliver a decision to the website
+# Exercise 4 - Deliver a web decision with a campaign
 
 In this exercise, you link a selection strategy to a Code-Based Experience for real-time web banner personalization.
 

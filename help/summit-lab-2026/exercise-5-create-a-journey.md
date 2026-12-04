@@ -1,13 +1,12 @@
 ---
 title: Exercise 5 - Create a journey
-description: Reuse the selection strategy in a behavior-triggered journey for SMS offer delivery.
-feature: Journeys
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration: 
-last-substantial-update: '2026-05-12T00:00:00.000Z'
-jira: KT-
+description: In this exercise, you reuse the selection strategy in a behavior-triggered journey for SMS offer delivery.
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 543
+last-substantial-update: 2026-12-04
+jira: KT-23360
 index: false
 autotag-review: '2026-05-14T18:11:38.354Z'
 TQID: 'https://experienceleague.adobe.com/LiZsDte0ZA1di7WtzWtLp92qQknuWP9AV7X2FdXpGNE'
@@ -33,4 +32,4 @@ level_v2:
 
 In this exercise, you reuse the selection strategy in a behavior-triggered journey for SMS offer delivery.
 
->[!VIDEO](https://video.tv.adobe.com/v/XXXXXXX/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)

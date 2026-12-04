@@ -1,11 +1,11 @@
 ---
 title: Lecture 1 - How Experience Decisioning works
-description: Explore how Adobe Journey Optimizer Decisioning selects and delivers the most relevant offer for each customer — from offer pools and collections, through eligibility filtering and ranking, to selection strategies and decision policies.
+description: Explore how Adobe Journey Optimizer Decisioning uses offer collections, eligibility rules, ranking, and selection strategies to deliver relevant offers.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Technical Video
-duration: 499
+duration: 500
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21188
 index: false
