@@ -354,7 +354,7 @@ CARDS
  
 ### SMS/MMS/RCS
 
-Configure **SMS/MMS/RCS channels** with the standard providers (Twilio,Synch or Infobip) or using a custom SMS provider:
+Configure **SMS/MMS/RCS channels** with the standard providers (Twilio,Sinch or Infobip) or using a custom SMS provider:
 
 <!--
 CARDS
